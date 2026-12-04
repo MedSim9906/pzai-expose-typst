@@ -110,7 +110,7 @@
   // --- Headings: sans-serif bold, \Large / \large / \normalsize -------------
   set heading(numbering: heading-numbering)
   show heading: it => {
-    let above = if it.level == 1 { 1.8em } else if it.level == 2 { 1.5em } else { 1.3em }
+    let above = if it.level == 1 { 2.1em } else if it.level == 2 { 1.8em } else { 1.5em }
     let below = above * 0.8
     set text(font: sans-fonts, weight: "bold")
     set par(first-line-indent: 0pt, justify: false)
